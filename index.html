@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Модель Солнечной системы</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="canvas-container"></div>
+
+    <div id="controls-panel">
+        <h2>Управление симуляцией</h2>
+        
+        <div class="control-group">
+            <label>Скорость времени:</label>
+            <div class="button-row">
+                <button id="btn-slower">⏪ Медленнее</button>
+                <button id="btn-pause">⏸️ Пауза</button>
+                <button id="btn-faster">Быстрее ⏩</button>
+            </div>
+        </div>
+
+        <div class="control-group">
+            <label>Текущая скорость: <span id="speed-value">1.0</span>x</label>
+            <input type="range" id="speed-slider" min="0" max="5" step="0.1" value="1">
+        </div>
+
+        <div class="control-group info">
+            <p>🖱️ <strong>Управление камерой:</strong></p>
+            <ul>
+                <li>Левая кнопка мыши — вращение</li>
+                <li>Колесико — приближение/удаление</li>
+                <li>Правая кнопка мыши — перемещение</li>
+            </ul>
+        </div>
+
+        <div class="planet-info">
+            <h3>Планеты:</h3>
+            <ul id="planet-list">
+                <li><span class="dot mercury"></span> Меркурий</li>
+                <li><span class="dot venus"></span> Венера</li>
+                <li><span class="dot earth"></span> Земля</li>
+                <li><span class="dot mars"></span> Марс</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
